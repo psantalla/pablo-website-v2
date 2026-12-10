@@ -1,5 +1,6 @@
 ---
 title: "Now"
+description: "Current snapshot of how my life loosely look like right now. Work, loosely personal stuff but still maybe relevant? an overview of my diary."
 eleventyNavigation:
   key: "Now"
   order: 3

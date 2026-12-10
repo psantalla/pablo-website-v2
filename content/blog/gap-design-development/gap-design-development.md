@@ -10,6 +10,8 @@ draft: false
   <figcaption>Website mockup // wireframes // blueprint by <a href="https://www.figma.com/@martina" target="_blank" rel="noopener noreferrer">Martina</a></figcaption>
 </figure>
 
+Solo quería ver si lo de actualizar contenido funciona de nuevo.
+
 As I was reading the job offer posted by the company I now work for, something caught my attention: they were looking for a 60% web designer and 40% "code ninja." Perhaps each marketing agency has different requirements, but rarely do these two numbers vary significantly.
 
 I understand that job roles can be quite specific, but in the common market, the exchange of information between designers and developers seems to be increasingly blurred.

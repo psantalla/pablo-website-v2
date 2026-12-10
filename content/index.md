@@ -1,5 +1,6 @@
 ---
 layout: layouts/home.njk
+description: "I'm Pablo, a frontend dev based in Los Angeles. This is my personal site, where I write and keep track of the projects I work on."
 numberOfLatestPostsToShow: 10
 numberOfLatestProjectsToShow: 10
 ---
